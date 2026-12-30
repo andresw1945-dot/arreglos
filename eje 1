@@ -1,0 +1,37 @@
+package javaapplication15;
+public class JavaApplication15 {
+    public static void main(String[] args) {
+int [] arreglo = {23, 87, 45, 12, 90, 3, 76, 58, 19, 64, 8, 91, 34, 50, 77};
+int max = arreglo [0]; /* variables*/
+int min = arreglo [0];
+int suma = 0;
+int pares = 0;
+for (int i = 0; i < arreglo.length; i++){ //ciclo for
+   suma += arreglo [i];   // acumula el total
+
+if (arreglo [i] %2 ==0){  /*en tal caso que sean pares, se tienen que dividir 
+    en dos y dar como resultado 0*/
+    pares++; //va contando los numeros pares
+}
+if (arreglo [i]>max){ //asigna el arreglo a la variable max
+    max=arreglo[i]; //el numero mayor se guarda en max
+}
+if (arreglo [i]<min){ /*si el arreglo es menor se guarda en la variable min*/
+    min=arreglo[i];     
+}
+
+        }
+double promedio = (double)suma / arreglo.length;
+/*se crea una variable double para el promedio y se cambia suma a la variable 
+double con esto, se permite hacer el promedio dividiendo la suma de todos los 
+numeros por la cantida de elementos que hay en el arreglo
+*/
+System.out.println("total: " + suma);
+System.out.println("Numeros pares: " + pares);
+System.out.println("Numero mayor: " + max);
+System.out.println("Numero menor: " + min);
+System.out.println("Promedio: " + promedio);
+
+    }
+    
+}
